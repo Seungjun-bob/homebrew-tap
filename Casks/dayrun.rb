@@ -1,6 +1,6 @@
 cask "dayrun" do
-  version "0.1.10"
-  sha256 "21d09e31bc9beaa3be94afa5b3b3ea9884840507406326a3552a33cb735f0a11"
+  version "0.1.11"
+  sha256 "702636bb9c17c3a33959aa0ad782db9bfd2c26df612c02f695ef9c04f013c909"
 
   url "https://github.com/Seungjun-bob/dayrun/releases/download/v#{version}/DayRun-#{version}.dmg"
   name "DayRun"
